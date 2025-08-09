@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap');
+
+:root{
+    --color-primatio: #000000;
+    --color-secundario: #f6f6f6;
+    --color-terciario: #22d4fd;
+
+    --funte-Oxanium: 'Oxanium', sans-serif;
+    --funte-UnifrakturCook: 'UnifrakturCook', sans-serif;
+    --funte-Alegreya: 'Alegreya', serif;
+}
+
+body{
+    background-color: var(--color-primatio);
+    color: var(--color-secundario);
+    box-sizing: border-box;
+}
+
+.header{
+    padding: 2% 0% 0% 15%;
+}
+
+.header_menu{
+    display: flex;
+    gap: 80px;
+}
+
+.header_menu_link{
+    font-family: var(--funte-Oxanium);
+    font-size: 1.875 rem;
+    font-weight: 640;
+    color: var(--color-terciario);
+    text-decoration: none;       
+}
+
+.presentacion{
+    display: flex;
+    align-items: center;
+    padding: 6% 15%;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+strong {
+    color: rgb(17, 175, 2);
+}
+
+.presentacion_contenido{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.presentacion_contenido_titulo{
+    font-size: 2.625rem;
+    font-family: var(--funte-UnifrakturCook);
+}
+
+.presentacion_contenido_texto{
+    font-size: 1.875 rem;
+    font-family: var(--funte-Oxanium);
+
+}
+
+.presentacion_enlaces{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.875.5 rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.presentacion_enlaces_subtitulo{
+    font-family: var(--funte-UnifrakturCook);
+    font-size: 1.1.875 rem;
+    font-weight: 400;
+}
+
+.presentacion_enlaces_link{
+    text-decoration: none;       
+    width: 50%;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 16px;
+    font-family: var(--funte-Alegreya);
+    color: white;
+    border: 2px solid #22d4fd;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+}
+.presentacion_enlaces_link:hover{
+    background-color: #272727;
+}
+
+.footer{
+    background-color: var(--color-terciario);
+    padding: 24px;
+    color: var(--color-primatio);
+    text-align: center;
+    font-family: var(--funte-Alegreya);
+    font-size: 1.1.875 rem;
+    font-weight: 400;
+
+}
+
+.presentacion_imagen{
+    width: 50%;
+}
+
+
+@media (max-width: 1200px) {
+
+    .header{
+        padding: 10%;
+    }
+
+    .header_menu{
+        justify-content: center;
+    }
+
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+
+    .presentacion_contenido{
+        width: auto;
+    }
+}
